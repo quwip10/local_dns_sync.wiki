@@ -4,6 +4,9 @@ KNOWN ISSUES/BUGS:
 1. No error checking of user input
 
 FEATURE REQUESTS:
+
 Check if IP address already exists in file
+
 Ability to update IP Addresses/hostnames for existing hosts in lan.list
+
 Validate IP address that gets entered (add ping validation?)
